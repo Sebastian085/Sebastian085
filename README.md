@@ -6,7 +6,7 @@
 
 ---
 
-### 🚀 Sobre mí
+### Sobre mí
 - Actualmente cursando el último año de **Ingeniería en Sistemas Computacionales**.
 - Construyendo soluciones web modernas, funcionales y centradas en la experiencia de usuario.
 - En constante aprendizaje y desarrollo de proyectos prácticos de software a medida.
