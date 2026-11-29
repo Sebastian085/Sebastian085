@@ -36,4 +36,4 @@
 
 ### Proyectos Destacados
 
-- **Tarjeta de Perfil Digital:** Interfaz interactiva con modo oscuro y diseño responsivo construida desde cero.
+- **Tarjeta de Perfil Digital:** Interfaz interactiva con modo oscuro y diseño responsivo construida desde cero. [https://shirocardprofile.netlify.app](https://shirocardprofile.netlify.app)
